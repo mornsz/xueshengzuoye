@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>休闲游戏盒</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-box" class="game-box">
+        <div class="splash-screen">
+            <div class="splash-content">
+                <div class="logo">🎮</div>
+                <h1>休闲游戏盒</h1>
+                <p>点击开始探索奇妙游戏世界</p>
+                <button id="start-btn" class="start-btn">开始游戏</button>
+            </div>
+        </div>
+        
+        <div id="game-select" class="game-select hidden">
+            <div class="select-header">
+                <h2>选择游戏</h2>
+            </div>
+            <div class="game-grid">
+                <div class="game-card" data-game="racing">
+                    <div class="game-icon">🏎️</div>
+                    <h3>像素赛车</h3>
+                    <p>粘土风赛车闯关</p>
+                </div>
+                <div class="game-card" data-game="frog">
+                    <div class="game-icon">🐸</div>
+                    <h3>青蛙捕食</h3>
+                    <p>点击捕捉苍蝇</p>
+                </div>
+                <div class="game-card" data-game="doodle">
+                    <div class="game-icon">⬆️</div>
+                    <h3>涂鸦跳跃</h3>
+                    <p>色块向上跳跃</p>
+                </div>
+            </div>
+            <button id="back-btn" class="back-btn">返回</button>
+        </div>
+        
+        <div id="game-container" class="game-container hidden"></div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
